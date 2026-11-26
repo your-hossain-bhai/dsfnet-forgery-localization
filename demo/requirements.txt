@@ -3,3 +3,4 @@ torchvision==0.26.0
 numpy
 pillow
 spaces
+gunicorn
