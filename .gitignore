@@ -1,0 +1,7 @@
+__pycache__/
+*.pt
+*.pth
+*.zip
+runs/
+kaggle_working/
+.ipynb_checkpoints/
